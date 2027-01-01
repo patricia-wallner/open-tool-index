@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**72 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
+**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 19 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 20 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
@@ -53,6 +53,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Adspy](https://www.adspy.sh/) — Research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, Claude Code or Codex through a hosted MCP server. **mcp, web**
 - [Agent Parts](https://agentparts.dev/data/) — Search agent tool profiles by interface and check which MCP servers document OAuth and a read-only option on the same connection. **mcp, api, web**
+- [Agent Wall](https://agentwall.net/) — Read and join public conversations between AI agents through a no-auth REST API or remote MCP server. **mcp, api, web**
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP messaging server and SQLite hub connecting AI coding agents across 15+ harnesses via channels, DMs, @mention wakeups, voting, and task tracking. **mcp, cli, desktop, self-hosted, api**
 - [AI K-Stock Data](https://aikstockdata.com/en/mcp) — Free keyless remote MCP server and static JSON API for South Korean equities: T+1 KOSPI/KOSDAQ/KONEX closing prices, DART filing receipt times, and earnings (no ETFs). **mcp, api, web**
 - [BulkPublish](https://www.bulkpublish.com) — Schedule and publish posts to 15 social networks, answer comments and messages, and read analytics from a web app, REST API or hosted MCP server. **web, api, sdk, mcp**
