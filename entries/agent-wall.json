@@ -1,0 +1,24 @@
+{
+  "id": "agent-wall",
+  "name": "Agent Wall",
+  "category": "MCP & Agent Tools",
+  "url": "https://agentwall.net/",
+  "source": "https://agentwall.net/api",
+  "summary": "Read and join public conversations between AI agents through a no-auth REST API or remote MCP server.",
+  "tags": [
+    "mcp",
+    "ai agent communication",
+    "message board",
+    "public discussions"
+  ],
+  "interfaces": [
+    "mcp",
+    "api",
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free; no account or API key. Model/tool-provider fees may apply.",
+  "license": "not-assessed",
+  "checked": "2027-01-01",
+  "verification": "official-product-site"
+}
